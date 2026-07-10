@@ -27,6 +27,9 @@ depends: [
   "dune"         {>= "3.17.0"}
 ]
 available: arch != "x86_32"
+conflicts: [
+  "oxcaml-compiler" {< "5.2.0minus39"}
+]
 synopsis: "Support code for FPGA hobby boards."
 description: "
 Interface code for FPGA hobby boards, useful library infrastructure, and build script generation.
